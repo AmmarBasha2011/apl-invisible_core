@@ -1,20 +1,20 @@
 {
-  "name": "invisible_core",
-  "package": "invisible_core",
-  "version": "1.0.0",
-  "title": "مكتبة invisible_core — مكتبة invisible_core للغة APL للغة APL",
-  "description": "مكتبة invisible_core للغة APL. كلمات عربية للغة APL تلف حزمة invisible_core.",
-  "entry": "invisible_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "invisible_core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "invisible_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-invisible_core"
+ "name": "invisible_core",
+ "package": "invisible_core",
+ "version": "1.0.0",
+ "title": "مكتبة invisible_core للغة APL",
+ "description": "مكتبة invisible_core للغة APL. كلمات عربية للغة APL تلف حزمة invisible_core.",
+ "entry": "invisible_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "invisible_core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "invisible_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-invisible_core"
 }
