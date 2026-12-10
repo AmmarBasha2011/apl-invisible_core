@@ -3,7 +3,7 @@
  "package": "invisible_core",
  "version": "1.0.0",
  "title": "مكتبة invisible_core للغة APL",
- "description": "مكتبة invisible_core للغة APL. كلمات عربية للغة APL تلف حزمة invisible_core.",
+ "description": "إعداد ملف تعريف Firefox متخفٍّ بأسماء عربية: التفضيلات الافتراضية وحالة العملية.",
  "entry": "invisible_core_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
